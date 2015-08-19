@@ -1,10 +1,14 @@
 # Battleship #
 
 **Team members**
-Richmond, Kai Hewat & Linh Bui 
+Richmond Kueh, Kai Hewat & Linh Bui 
 
 **Overview**
 Two fleets face off. The player is commanding a fleet and must strategically place his ships and destroy the enemy ships before his can be defeated. The target platform is PC. Video and audio will be a cartoon style and comical.
+
+**Game screens and flow** <- Richmond
+
+** User Interface ** <- Richmond
 
 **Gameplay**
 Players are presented with a board of pegs. The players are given a handful of ships ranging in length from 2 to 5 pegs long. Players aren't able to place ships partially or fully off the board, they must be entirely on the board. The ships may not overlap. When a ship is placed a sound effect is played. The player is unable to play their first time until after all their ships are on the board. When turns begin the player places one peg which is one attack somewhere on the opponents board. The player is presented with an empty board and can see dimensions but cannot see where enemy ships are located. When the peg is placed the player hears a sound effect, either a hit or a miss. If it's a hit the hit image is displayed on the location the player placed the peg. If it's a miss a red X is placed on that peg. The game continues until one player has destroyed all enemy ships. When one player destroys all the enemies ships the game end image is displayed accompanied by the game end music.
@@ -21,5 +25,4 @@ Players are presented with a board of pegs. The players are given a handful of s
 * Sound effect for placing ship
 * Game end sound
 * Game end image
-
 
