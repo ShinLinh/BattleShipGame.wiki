@@ -1,7 +1,7 @@
 # Battleship #
 
 **Team members**
-Kai Hewat & Linh Bui 
+Richmond, Kai Hewat & Linh Bui 
 
 **Overview**
 Two fleets face off. The player is commanding a fleet and must strategically place his ships and destroy the enemy ships before his can be defeated. The target platform is PC. Video and audio will be a cartoon style and comical.
