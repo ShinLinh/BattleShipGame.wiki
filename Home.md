@@ -31,7 +31,7 @@ When the game starts it will take Player 1 into an IU as above. *(BGM will initi
 ### During GamePlay UI
 <a href="http://imgur.com/GrMNoTw"><img src="http://i.imgur.com/GrMNoTw.jpg" title="source: imgur.com" /></a>
    
-Each players take turns shooting. For Example: Player 1 will have to press a grid on Player 2's Grid to shoot. Hit/Miss will end the turn.
+Each players take turns shooting. For Example: Player 1 will have to press a grid on Player 2's Grid to shoot. Hit/Miss will end the turn. *(BOOM.wav sound will activate upon shooting, when ships hit/destroyed will play EXPLODE.wav sound.)
 
 
 
