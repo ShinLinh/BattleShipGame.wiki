@@ -13,6 +13,8 @@ Two fleets face off. The player is commanding a fleet and must strategically pla
 **User Interface** <- Richmond
 ### Player1 View
 <a href="http://imgur.com/UBnOZZC"><img src="http://i.imgur.com/UBnOZZC.jpg" title="source: imgur.com" /></a>
+    
+
 Upon selecting a game mode, Player will be able to access their Grid UI to place their ships on.
 
 
