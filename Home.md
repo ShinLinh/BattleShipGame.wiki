@@ -8,7 +8,7 @@ Two fleets face off. The player is commanding a fleet and must strategically pla
 
 **Game screens and flow** <- Richmond
 <a href="http://imgur.com/YQtAiCc"><img src="http://i.imgur.com/YQtAiCc.jpg" title="source: imgur.com" /></a>
-^Game Flow 
+_^Game Flow_
 </ br>
 
 
