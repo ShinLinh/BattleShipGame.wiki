@@ -1,4 +1,4 @@
-# Battleship #  
+#Battleship#  
 
 **Team members**  
 Richmond Kueh, Kai Hewat & Linh Bui 
