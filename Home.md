@@ -26,9 +26,13 @@ This is an example of what it should look like after placing your ships.
 ### Player1 GamePlay UI
 <a href="http://imgur.com/OivH14L"><img src="http://i.imgur.com/OivH14L.jpg" title="source: imgur.com" /></a>
   
-When the game starts it will take Player 1 into an IU as above.
+When the game starts it will take Player 1 into an IU as above. *(BGM will initiate from this moment)
 
-### 
+### During GamePlay UI
+<a href="http://imgur.com/GrMNoTw"><img src="http://i.imgur.com/GrMNoTw.jpg" title="source: imgur.com" /></a>
+   
+Each players take turns shooting. For Example: Player 1 will have to press a grid on Player 2's Grid to shoot. Hit/Miss will end the turn.
+
 
 
 **Gameplay**  
