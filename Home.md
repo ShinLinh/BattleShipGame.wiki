@@ -1,4 +1,4 @@
-#Battleship
+
 
 **Team members**  
 Richmond Kueh, Kai Hewat & Linh Bui 
@@ -7,6 +7,7 @@ Richmond Kueh, Kai Hewat & Linh Bui
 Two fleets face off. The player is commanding a fleet and must strategically place his ships and destroy the enemy ships before his can be defeated. The target platform is PC. Video and audio will be a cartoon style and comical.
 
 **Game screens and flow** <- Richmond
+![Game Flow](http://imgur.com/YQtAiCc)#Battleship
 
 **User Interface** <- Richmond
 
@@ -27,4 +28,3 @@ Players are presented with a board of pegs. The players are given a handful of s
 * Sound effect for placing ship
 * Game end sound
 * Game end image
-
