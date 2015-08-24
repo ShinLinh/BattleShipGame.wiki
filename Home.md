@@ -13,7 +13,8 @@ _(Game Flow)_
 
 **User Interface** <- Richmond
 Upon selecting a game mode, Player will be able to access their Grid UI to place their ships on.
-**Player1 View**
+
+## **Player1 View**
 <a href="http://imgur.com/UBnOZZC"><img src="http://i.imgur.com/UBnOZZC.jpg" title="source: imgur.com" /></a>
 _(UI_Player1_View)_
 
