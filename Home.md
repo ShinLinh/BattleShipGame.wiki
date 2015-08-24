@@ -8,12 +8,9 @@ Two fleets face off. The player is commanding a fleet and must strategically pla
 
 **Game screens and flow** <- Richmond
 <a href="http://imgur.com/YQtAiCc"><img src="http://i.imgur.com/YQtAiCc.jpg" title="source: imgur.com" /></a>
-_(Game Flow)_
 
 
 **User Interface** <- Richmond
-
-
 ### Player1 View
 <a href="http://imgur.com/UBnOZZC"><img src="http://i.imgur.com/UBnOZZC.jpg" title="source: imgur.com" /></a>
 Upon selecting a game mode, Player will be able to access their Grid UI to place their ships on.
@@ -21,10 +18,12 @@ Upon selecting a game mode, Player will be able to access their Grid UI to place
 
 ### Player1 Set Ship
 <a href="http://imgur.com/NOi69FB"><img src="http://i.imgur.com/NOi69FB.jpg" title="source: imgur.com" /></a>
+  
 This is an example of what it should look like after placing your ships.
 
 ### Player1 GamePlay UI
 <a href="http://imgur.com/OivH14L"><img src="http://i.imgur.com/OivH14L.jpg" title="source: imgur.com" /></a>
+  
 When the game starts it will take Player 1 into an IU as above.
 
 ### 
