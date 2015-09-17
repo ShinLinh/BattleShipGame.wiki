@@ -34,9 +34,10 @@ When the game starts it will take Player 1 into an IU as above. *(BGM will initi
 Each players take turns shooting. For Example: Player 1 will have to click a grid on Player 2's Grid to shoot. Hit/Miss will end the turn. *(BOOM.wav sound will activate upon shooting, when ships hit/destroyed will play EXPLODE.wav sound.)
 
 **Gameplay**  
-Deployment Phase  
+Deployment phase  
 * Players are presented with a gridded board. 
 * Each player is given a handful of ships ranging in length from 1 to 5- grid long. They will then have to deploy all 5 on the board without having any overlapping ship, or any ship fully or partially off the board.
+Main game phase  
 * The player is presented with an empty board and can see dimensions but cannot see where enemy ships are located.
 When each turn begins, the player places can pick one grid to attack on the opponent's board.  When an attack occurs, the result will be either a hit or a miss. 
 * If it's a hit the hit image is displayed on the location the player placed the peg. If it's a miss a red X is placed on that peg. 
