@@ -3,6 +3,10 @@
 **Team members**  
 Richmond Kueh, Kai Hewat & Linh Bui 
 
+
+[[images/benwhitla_battleship05.jpg]]  
+(image source: http://benwhitla.com/img/work/benwhitla_battleship05.jpg)  
+
 **Overview**  
 Two fleets face off. The player is commanding a fleet and must strategically place his ships and destroy the enemy ships before his can be defeated. The target platform is PC. Video and audio will be a cartoon style and comical.
 
@@ -56,3 +60,4 @@ When each turn begins, the player places can pick one grid to attack on the oppo
 * Sound effect for placing ship
 * Game end sound
 * Game end image
+
