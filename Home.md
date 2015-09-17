@@ -49,7 +49,6 @@ When each turn begins, the player places can pick one grid to attack on the oppo
 * If it's a hit the hit image is displayed on the location the player placed the peg. If it's a miss a red X is placed on that peg. 
 * The game continues until one player has destroyed all enemy ships.  
 
-</ br>
 **Assets**
 * Image of board to place ships on
 * Images of ships to place
